@@ -18,6 +18,13 @@
 # commits both files only when they actually changed, so there is no
 # commit loop and no double-commit fight. GITHUB_TOKEN pushes do not
 # re-trigger workflows, so the push trigger below is safe.
+# IMPORTANT: with output_action: none the action renders into
+# /metrics_renders on the runner host (its Docker container mounts that
+# path as /renders) and never copies anything into the checkout — so a
+# copy step below moves both SVGs into assets/metrics/ before the
+# commit step. Without it the commit step sees "no metrics changes"
+# forever and neither variant ever lands (this is exactly what happened
+# in run #5: both renders stayed in /metrics_renders).
 #
 # Pinned 2026-12-04: lowlighter/metrics@366f8b9d… is upstream master HEAD
 # (dormant since 2023-12-18 — no newer release exists; do NOT move to
@@ -135,6 +142,17 @@ jobs:
               {a:"#216e39", b:"#047857"},
             ])
             document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
+
+      - name: Copy rendered metrics into workspace
+        # See the header comment: output_action: none leaves the renders
+        # in /metrics_renders (root-owned), outside the checkout. Copy
+        # both variants in so the viewBox and commit steps below can see
+        # them. Fails loudly if a render is missing instead of silently
+        # committing nothing.
+        run: |
+          sudo cp /metrics_renders/assets/metrics/github-metrics.svg assets/metrics/github-metrics.svg
+          sudo cp /metrics_renders/assets/metrics/github-metrics-dark.svg assets/metrics/github-metrics-dark.svg
+          ls -la assets/metrics/
 
       - name: Add viewBox to generated SVGs
         run: |
