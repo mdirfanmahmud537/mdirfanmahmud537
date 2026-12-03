@@ -4,28 +4,43 @@
 # day (and on demand) into assets/contributions/. The README embeds them
 # with a <picture> element so dark/light mode each get the right variant.
 #
+# Colours are explicit Emerald-Gold (Platane/snk query options — verified
+# against the action source): color_snake is the snake, color_dots is
+# exactly 5 colours where index 0 is the empty-cell colour. There is no
+# separate empty-cell or SVG-background parameter. Dark: gold #D4AF37
+# snake on an emerald ramp; light: darker gold #927020 snake (pure gold
+# is too low-contrast on white).
+#
 # Permissions: contents:write only (the commit step pushes the SVGs).
 # No secrets, no PAT — the built-in GITHUB_TOKEN is enough.
-# The commit step only commits when the SVGs actually changed, so there is
-# no commit loop.
+# The commit step only commits when the SVGs actually changed, pulls with
+# rebase first, and retries the push, so there is no commit loop and no
+# lost push on a race.
 #
-# Pinned 2026-12-04: Platane/snk@v3 and actions/checkout@v4 at the time
-# of pinning. To update, resolve the new SHAs via:
+# Pinned 2026-12-04: Platane/snk@a041d6c2… is main HEAD, one commit newer
+# than the latest release v3.5.0 — no update needed. actions/checkout is
+# v5.1.0 (Node 24) — the previous v4.4.0 pin ran on the removed Node 20
+# runtime and produced a deprecation warning on every run. To update,
+# resolve the new SHAs via:
 #   curl -s https://api.github.com/repos/Platane/snk/commits/HEAD
-#   curl -s https://api.github.com/repos/actions/checkout/git/ref/tags/v4
+#   curl -s https://api.github.com/repos/actions/checkout/git/ref/tags/v5
+#
+# Schedule is staggered 30 minutes after the metrics workflow
+# (00:00 UTC) and both workflows share the `profile-assets` concurrency
+# group, so their pushes to main can never collide.
 
 name: Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "30 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: contribution-snake
+  group: profile-assets
   cancel-in-progress: false
 
 jobs:
@@ -34,22 +49,28 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
 
       - name: Generate contribution snake
         uses: Platane/snk@a041d6c27ba561a39f5be9c26a784812765e434b
         with:
           github_user_name: mdirfanmahmud537
           outputs: |
-            assets/contributions/github-contribution-grid-snake.svg
-            assets/contributions/github-contribution-grid-snake-dark.svg?palette=github-dark
+            assets/contributions/github-contribution-grid-snake.svg?color_snake=#927020&color_dots=#EBEDF0,#A7F3D0,#6EE7B7,#34D399,#047857
+            assets/contributions/github-contribution-grid-snake-dark.svg?color_snake=#D4AF37&color_dots=#161b22,#065F46,#059669,#10B981,#34D399
 
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/contributions/
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update contribution snake"
-            git push
+          if git diff --cached --quiet; then
+            echo "no snake changes"
+            exit 0
           fi
+          git commit -m "chore: update contribution snake"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || true
+            if git push; then break; fi
+            sleep 5
+          done
