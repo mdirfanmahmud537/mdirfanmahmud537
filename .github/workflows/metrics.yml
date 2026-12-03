@@ -1,30 +1,45 @@
 # GitHub Metrics — Obsidian Emerald profile dashboard
 #
-# Generates assets/metrics/github-metrics.svg once a day (and on demand).
-# The README embeds that local file, so the dashboard loads from GitHub's
-# own CDN instead of a third-party server.
+# Generates assets/metrics/github-metrics.svg (light) and
+# assets/metrics/github-metrics-dark.svg (dark) once a day, on push to
+# main, and on demand. The README embeds them with a <picture> element so
+# dark/light mode each get the right variant.
 #
-# Permissions: contents:write only (the action commits the generated SVG).
+# Theming: lowlighter/metrics has no config_colors input, so the theme is
+# applied with extras_css (root colours) + extras_js (the lunar-red
+# preset's fill-remap technique, with emerald values). The dark SVG's
+# background-color is standard CSS, not a documented metrics feature —
+# verify it renders on the first run; without it the SVG is transparent
+# and GitHub's dark page background shows through, which is also fine.
+#
+# Permissions: contents:write only (the commit step pushes the SVGs).
 # No secrets, no PAT — the built-in GITHUB_TOKEN is enough for public data.
-# The action only commits when the SVG actually changed, so there is no
-# commit loop.
+# output_action is none on both steps and a single manual commit step
+# commits both files only when they actually changed, so there is no
+# commit loop and no double-commit fight. GITHUB_TOKEN pushes do not
+# re-trigger workflows, so the push trigger below is safe.
 #
-# Pinned 2026-12-04: lowlighter/metrics@latest at the time of pinning.
-# To update, resolve the new SHA via:
+# Pinned 2026-12-04: lowlighter/metrics@366f8b9d… is upstream master HEAD
+# (dormant since 2023-12-18 — no newer release exists; do NOT move to
+# @latest). actions/checkout is v5.1.0 (Node 24) — v4 ran on the removed
+# Node 20 runtime. To update, resolve the new SHA via:
 #   curl -s https://api.github.com/repos/lowlighter/metrics/commits/HEAD
+#   curl -s https://api.github.com/repos/actions/checkout/git/ref/tags/v5
 
 name: GitHub Metrics
 
 on:
   schedule:
     - cron: "0 0 * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: github-metrics
+  group: profile-assets
   cancel-in-progress: false
 
 jobs:
@@ -32,7 +47,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - name: Generate metrics dashboard
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
+      - name: Generate metrics dashboard (dark)
         uses: lowlighter/metrics@366f8b9dfe3a59656c67d5dcad9950f59c9bc96d
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -43,5 +61,116 @@ jobs:
           plugin_languages_indepth: yes
           plugin_languages_details: percentage
           plugin_languages_limit: 8
-          plugin_languages_ignored: html, css, tex, dockerfile, makefile, shell
+          plugin_languages_ignored: tex, dockerfile, makefile, shell
+          plugin_languages_categories: markup, programming
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          output_action: none
+          filename: assets/metrics/github-metrics-dark.svg
+          extras_css: |
+            svg {
+              background-color: #0D1117;
+              color: #F0F6FC !important;
+            }
+            h1, h2, h3 {
+              color: #34D399 !important;
+            }
+            .field {
+              color: #F0F6FC;
+            }
+            .field svg {
+              fill: #34D399;
+            }
+          extras_js: |
+            for (const {a, b} of [
+              {a:"#ebedf0", b:"#161B22"},
+              {a:"#9be9a8", b:"#065F46"},
+              {a:"#40c463", b:"#059669"},
+              {a:"#30a14e", b:"#10B981"},
+              {a:"#216e39", b:"#34D399"},
+            ])
+            document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
+
+      - name: Generate metrics dashboard (light)
+        uses: lowlighter/metrics@366f8b9dfe3a59656c67d5dcad9950f59c9bc96d
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          template: classic
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Dhaka
+          plugin_languages: yes
+          plugin_languages_indepth: yes
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+          plugin_languages_ignored: tex, dockerfile, makefile, shell
+          plugin_languages_categories: markup, programming
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_activity: yes
+          plugin_activity_limit: 5
+          output_action: none
           filename: assets/metrics/github-metrics.svg
+          extras_css: |
+            svg {
+              background-color: #FFFFFF;
+              color: #1F2328 !important;
+            }
+            h1, h2, h3 {
+              color: #047857 !important;
+            }
+            .field {
+              color: #1F2328;
+            }
+            .field svg {
+              fill: #047857;
+            }
+          extras_js: |
+            for (const {a, b} of [
+              {a:"#ebedf0", b:"#D0D7DE"},
+              {a:"#9be9a8", b:"#A7F3D0"},
+              {a:"#40c463", b:"#34D399"},
+              {a:"#30a14e", b:"#059669"},
+              {a:"#216e39", b:"#047857"},
+            ])
+            document.querySelectorAll(`svg g [fill="${a}"]`).forEach(node => node.setAttribute("fill", b))
+
+      - name: Add viewBox to generated SVGs
+        run: |
+          python3 - <<'PY'
+          import re
+          for path in ("assets/metrics/github-metrics.svg",
+                       "assets/metrics/github-metrics-dark.svg"):
+              try:
+                  raw = open(path, encoding="utf-8").read()
+              except FileNotFoundError:
+                  print(f"missing (skipped): {path}")
+                  continue
+              m = re.search(r"<svg([^>]*)>", raw)
+              if not m or "viewBox" in m.group(1):
+                  continue
+              w = re.search(r'width="([\d.]+)"', m.group(1))
+              h = re.search(r'height="([\d.]+)"', m.group(1))
+              if not (w and h):
+                  continue
+              new = "<svg" + m.group(1) + f' viewBox="0 0 {w.group(1)} {h.group(1)}">'
+              open(path, "w", encoding="utf-8").write(raw[:m.start()] + new + raw[m.end():])
+              print(f"viewBox added: {path}")
+          PY
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/metrics/
+          if git diff --cached --quiet; then
+            echo "no metrics changes"
+            exit 0
+          fi
+          git commit -m "Update assets/metrics/github-metrics.svg - [Skip GitHub Action]"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main || true
+            if git push; then break; fi
+            sleep 5
+          done
