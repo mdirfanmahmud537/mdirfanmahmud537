@@ -116,7 +116,7 @@ PostgreSQL · Supabase
 
 ### Tools
 
-<img src="assets/icons/git.svg" alt="Git" height="40"> <img src="assets/icons/github.svg" alt="GitHub" height="40">
+<img src="assets/icons/git.svg" alt="Git" height="40"> <img src="assets/icons/github.svg" alt="GitHub" height="40"> <img src="assets/icons/vscode.svg" alt="VS Code" height="40">
 
 Git · GitHub · VS Code
 
