@@ -1,0 +1,46 @@
+# Validate Profile — automated quality checks
+#
+# Runs scripts/validate_assets.py on every push and pull request that
+# touches the README, assets, scripts, or workflows. It checks Markdown
+# structure, YAML syntax, SVG validity, local asset references, internal
+# links, image sizes, workflow pins and schedules, and accidental secret
+# exposure. It is read-only: it never commits anything.
+#
+# Pinned 2026-12-04: actions/checkout is v5.1.0 (Node 24). To update,
+# resolve the new SHA via:
+#   curl -s https://api.github.com/repos/actions/checkout/git/ref/tags/v5
+
+name: Validate Profile
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - assets/**
+      - scripts/**
+      - .github/workflows/**
+  pull_request:
+    paths:
+      - README.md
+      - assets/**
+      - scripts/**
+      - .github/workflows/**
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-profile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+
+      - name: Run profile validator
+        run: python3 scripts/validate_assets.py
