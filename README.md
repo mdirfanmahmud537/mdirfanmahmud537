@@ -5,7 +5,9 @@
   Neon Mint #34D399 · Deep Emerald #065F46 · Champagne Gold #D4AF37
   Platinum #F0F6FC · Silver Grey #8B949E · Border #30363D
   Branding assets are local SVGs in assets/branding/.
-  assets/metrics/github-metrics.svg is generated daily by .github/workflows/metrics.yml
+  Technology icons are Simple Icons (CC0 1.0) in assets/icons/.
+  Project previews are local WebP captures in assets/projects/.
+  assets/metrics/github-metrics*.svg are generated daily by .github/workflows/metrics.yml
   assets/contributions/*.svg are generated daily by .github/workflows/contribution-snake.yml
 -->
 
@@ -15,7 +17,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/branding/typing-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/branding/typing-light.svg">
-    <img src="assets/branding/typing-dark.svg" alt="Software Engineering Student — Building Ideas Into Software — Exploring Data Structures and Algorithms — Learning. Developing. Growing." width="700">
+    <img src="assets/branding/typing-light.svg" alt="Software Engineering Student — Building Ideas Into Software — Exploring Data Structures and Algorithms — Learning. Developing. Growing." width="700">
   </picture>
 </p>
 
@@ -25,15 +27,13 @@
   <a href="https://github.com/mdirfanmahmud537"><img src="assets/branding/social-github.svg" alt="GitHub" height="48"></a>
 </p>
 
----
-
 ## ◆ About Me
 
 <img src="assets/branding/monogram.svg" alt="IM monogram" width="120" align="left">
 
-I am **Md Irfan Mahmud**, a **B.Sc. in Software Engineering** student at **Daffodil International University** (5th Semester, CGPA 3.50), based in Tongi, Gazipur, Bangladesh.
+I am **Md Irfan Mahmud**, a software engineering student at **Daffodil International University**, based in Tongi, Gazipur, Bangladesh.
 
-I build software to learn how it works — a living snake encyclopedia used by real visitors, a personal portfolio, a banking system in C, and semester coursework in C and Java. My interests are software engineering, programming, problem solving, data structures and algorithms, web development, database systems, and exploring data science.
+I build software to learn how it works — a living snake encyclopedia, a personal portfolio, a banking system in C, and semester coursework in C and Java. My interests are software engineering, programming, problem solving, data structures and algorithms, web development, database systems, and exploring data science.
 
 > *Lernen. Entwickeln. Wachsen.* — Learn. Develop. Grow.
 
@@ -43,8 +43,8 @@ I build software to learn how it works — a living snake encyclopedia used by r
 
 ## ◆ Current Focus
 
-- **Snake Menia** — maintaining and extending the live encyclopedia: 326 species, Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
-- **Data Structures & Algorithms** — regular problem-solving practice in C, C++ and Java.
+- **Snake Menia** — maintaining the live encyclopedia: 326 species, Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
+- **Data Structures & Algorithms** — regular problem-solving practice in C, plus Java OOP coursework at DIU.
 - **Data Science exploration** — Python and statistics fundamentals.
 - **5th-semester coursework** — software engineering, databases, and object-oriented programming at DIU.
 
@@ -54,7 +54,7 @@ I build software to learn how it works — a living snake encyclopedia used by r
 
 ### Snake Menia — The Living Snake Encyclopedia
 
-<img src="https://mdirfanmahmud537.github.io/Snake-Menia/og-image.png" alt="Snake Menia — a 326-species snake encyclopedia" width="100%">
+<img src="assets/projects/snake-menia-preview.webp" alt="Snake Menia homepage — a 326-species snake encyclopedia" width="100%">
 
 A full encyclopedia of **326 snake species** with a world atlas, quiz, collections, taxonomy explorer, and native interface in **22 languages** — including Bangla. Live Supabase backend with Google sign-in, dashboard, community posts, 1:1 messaging, and an admin panel. Installable PWA with offline species pages.
 
@@ -64,9 +64,9 @@ A full encyclopedia of **326 snake species** with a world atlas, quiz, collectio
 
 [Repository](https://github.com/mdirfanmahmud537/Snake-Menia) · [Live Demo](https://mdirfanmahmud537.github.io/Snake-Menia/)
 
----
-
 ### Personal Portfolio
+
+<img src="assets/projects/portfolio-preview.webp" alt="Personal portfolio homepage — Md Irfan Mahmud, Software Developer and SE Student" width="100%">
 
 A fast, accessible, static portfolio built with semantic HTML5, modern CSS, and vanilla JavaScript — self-hosted fonts, no framework, no tracking. Sections for About, Technical Skills, Featured Projects, Experience & Timeline, and Academic Highlights, plus a resume dialog.
 
@@ -74,17 +74,17 @@ A fast, accessible, static portfolio built with semantic HTML5, modern CSS, and 
 
 [Repository](https://github.com/mdirfanmahmud537/Portfolio) · [Live Demo](https://mdirfanmahmud537.github.io/Portfolio/)
 
----
-
 ### Capstone — Banking Transaction Management System
 
-A **1,538-line C console application** for the SE 133 Software Development Capstone. Implements SRS requirements FR1–FR24 and NFR1–NFR6: login and authentication, account management, transactions, search, balance and statement history, reports, sorting, low-balance alerts, backup and restore, and action logging — with persistent text-file storage and admin, staff, and customer roles.
+<img src="assets/projects/capstone-terminal.webp" alt="Banking Transaction Management System running in a terminal — admin login, account creation, and a deposit" width="100%">
+
+*Real run of the program with demo data — an account is created and $500 is deposited.*
+
+A **1,538-line C console application** for the SE 133 Software Development Capstone, built to the course spec (FR1–FR24, NFR1–NFR6): login, accounts, transactions, search, statements, reports, alerts, backup/restore, and logging — with persistent file storage and admin, staff, and customer roles.
 
 **Tech:** C
 
 [Repository](https://github.com/mdirfanmahmud537/Capstone-Project)
-
----
 
 ### Academic Work
 
@@ -98,19 +98,27 @@ Semester-organized university coursework, programming assignments, lab tasks, an
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js&theme=dark" alt="Programming languages: C, C++, Java, Python, JavaScript">
+<img src="assets/icons/c.svg" alt="C" height="40"> <img src="assets/icons/python.svg" alt="Python" height="40"> <img src="assets/icons/javascript.svg" alt="JavaScript" height="40">
+
+C · Python · JavaScript
 
 ### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web development: HTML5, CSS3">
+<img src="assets/icons/html5.svg" alt="HTML5" height="40"> <img src="assets/icons/css.svg" alt="CSS3" height="40"> <img src="assets/icons/leaflet.svg" alt="Leaflet" height="40">
+
+HTML5 · CSS3 · Leaflet · PWA
 
 ### Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="Databases: MySQL, Supabase (PostgreSQL)">
+<img src="assets/icons/postgresql.svg" alt="PostgreSQL" height="40"> <img src="assets/icons/supabase.svg" alt="Supabase" height="40">
+
+PostgreSQL · Supabase
 
 ### Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools: Git, GitHub, VS Code">
+<img src="assets/icons/git.svg" alt="Git" height="40"> <img src="assets/icons/github.svg" alt="GitHub" height="40">
+
+Git · GitHub · VS Code
 
 ### Computer Science Fundamentals
 
@@ -118,17 +126,21 @@ Data Structures & Algorithms · Object-Oriented Programming · Database Systems 
 
 ### Currently Learning
 
-Python · Data Science · Statistics — exploration in progress, not yet demonstrated in shipped projects.
+Java (OOP coursework) · Data Science with Python · Statistics — actively learning, not yet demonstrated in shipped projects.
 
-*Icons show technologies used in public repositories. No proficiency scores — the work above speaks for itself.*
+*Technology icons: Simple Icons (CC0 1.0), stored locally. Shown technologies are used in public repositories; Python is used in build and tooling scripts, and its application-level use for data science is still being learned. No proficiency scores — the work above speaks for itself.*
 
 ---
 
 ## ◆ GitHub Engineering Dashboard
 
-<img src="assets/metrics/github-metrics.svg" alt="GitHub metrics: contribution activity, repositories, community, and language distribution for mdirfanmahmud537">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/github-metrics-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/metrics/github-metrics.svg">
+  <img src="assets/metrics/github-metrics.svg" alt="GitHub metrics: contribution activity, repositories, community, and language distribution for mdirfanmahmud537">
+</picture>
 
-*Generated daily by [GitHub Actions](.github/workflows/metrics.yml) with [lowlighter/metrics](https://github.com/lowlighter/metrics). Scope: public activity · Timezone: Asia/Dhaka. Language share reflects repository bytes, not proficiency.*
+*Generated daily by [GitHub Actions](.github/workflows/metrics.yml) with [lowlighter/metrics](https://github.com/lowlighter/metrics). Scope: public activity · Timezone: Asia/Dhaka. Language share is sampled from recent commits and grouped by category (markup vs programming) — it reflects code volume, not proficiency.*
 
 ---
 
@@ -150,10 +162,10 @@ Python · Data Science · Statistics — exploration in progress, not yet demons
 - **HSC** — BAF Shaheen College · GPA 5.00
 - **SSC** — Safiuddin Sarker Academy · GPA 5.00
 
-- **[Semester 01](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-01)** — Programming Fundamentals · 14 C programming and lab exercises
+- **[Semester 01](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-01)** — Programming Fundamentals · 12 C programs and lab exercises
 - **[Semester 02](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-02)** — Coursework in progress · repository created; content being added
 
-*Semesters 03–05 will appear here as coursework lands in the [Academic_Work](https://github.com/mdirfanmahmud537/Academic_Work) repository.*
+*Semester 03–04 coursework is not yet uploaded to GitHub — it will appear here as it lands in the [Academic_Work](https://github.com/mdirfanmahmud537/Academic_Work) repository.*
 
 ---
 
@@ -162,15 +174,15 @@ Python · Data Science · Statistics — exploration in progress, not yet demons
 ```
 Software Engineering
 ├── ✅ Programming Fundamentals (C)
-├── ✅ Object-Oriented Programming (C & Java)
+├── 🔄 Object-Oriented Programming (Java)
 ├── 🔄 Data Structures & Algorithms
-├── 🔄 Database Systems (SQL / MySQL)
+├── ✅ Database Systems (SQL / PostgreSQL)
 ├── ✅ Web Development (HTML / CSS / JavaScript)
-├── 🔄 Supabase & Backend Basics
+├── ✅ Supabase & Backend Basics
 └── ⏳ Software Architecture
 
 Data Science Exploration
-├── 🔄 Python
+├── 🔄 Python (tooling scripts shipped; application use in progress)
 ├── ⏳ Statistics Fundamentals
 ├── ⏳ Data Analysis
 └── ⏳ Machine Learning Fundamentals
