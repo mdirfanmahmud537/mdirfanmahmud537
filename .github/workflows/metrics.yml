@@ -152,6 +152,11 @@ jobs:
         run: |
           sudo cp /metrics_renders/assets/metrics/github-metrics.svg assets/metrics/github-metrics.svg
           sudo cp /metrics_renders/assets/metrics/github-metrics-dark.svg assets/metrics/github-metrics-dark.svg
+          # /metrics_renders is root-owned, so sudo cp leaves a NEW file
+          # root-owned (the dark one — the light one keeps runner ownership
+          # because cp overwrites it in place). Hand both back to the
+          # runner, or the viewBox step below fails with PermissionError.
+          sudo chown runner:runner assets/metrics/github-metrics.svg assets/metrics/github-metrics-dark.svg
           ls -la assets/metrics/
 
       - name: Add viewBox to generated SVGs
