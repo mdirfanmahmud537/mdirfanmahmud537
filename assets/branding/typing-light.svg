@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 56" role="img" aria-labelledby="typeTitleL">
+  <title id="typeTitleL">Software Engineering Student — Building Ideas Into Software</title>
+  <desc>Rotating introduction lines, light-mode colours. If animation is not supported, the first line is shown statically.</desc>
+  <g font-family="ui-monospace, 'Cascadia Code', Consolas, monospace" font-size="25" text-anchor="middle">
+    <text x="350" y="36" fill="#065F46" opacity="1"><animate attributeName="opacity" dur="16s" begin="0s" values="0;1;1;0" keyTimes="0;0.03125;0.21875;0.25" repeatCount="indefinite"/>Software Engineering Student<tspan fill="#065F46"><animate attributeName="opacity" dur="1s" values="1;0;1" repeatCount="indefinite"/>&#9646;</tspan></text>
+    <text x="350" y="36" fill="#065F46" opacity="0"><animate attributeName="opacity" dur="16s" begin="4s" values="0;1;1;0" keyTimes="0;0.03125;0.21875;0.25" repeatCount="indefinite"/>Building Ideas Into Software<tspan fill="#065F46"><animate attributeName="opacity" dur="1s" values="1;0;1" repeatCount="indefinite"/>&#9646;</tspan></text>
+    <text x="350" y="36" fill="#065F46" opacity="0"><animate attributeName="opacity" dur="16s" begin="8s" values="0;1;1;0" keyTimes="0;0.03125;0.21875;0.25" repeatCount="indefinite"/>Exploring Data Structures &amp; Algorithms<tspan fill="#065F46"><animate attributeName="opacity" dur="1s" values="1;0;1" repeatCount="indefinite"/>&#9646;</tspan></text>
+    <text x="350" y="36" fill="#065F46" opacity="0"><animate attributeName="opacity" dur="16s" begin="12s" values="0;1;1;0" keyTimes="0;0.03125;0.21875;0.25" repeatCount="indefinite"/>Learning. Developing. Growing.<tspan fill="#065F46"><animate attributeName="opacity" dur="1s" values="1;0;1" repeatCount="indefinite"/>&#9646;</tspan></text>
+  </g>
+</svg>

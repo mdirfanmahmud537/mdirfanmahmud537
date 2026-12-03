@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 172 48" role="img" aria-label="Portfolio">
+  <rect x="1" y="1" width="170" height="46" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="4" height="46" fill="#10B981"/>
+  <g stroke="#34D399" stroke-width="2" fill="none">
+    <circle cx="28" cy="24" r="11"/>
+    <ellipse cx="28" cy="24" rx="5" ry="11"/>
+    <line x1="17" y1="24" x2="39" y2="24"/>
+  </g>
+  <text x="50" y="30" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#F0F6FC">Portfolio</text>
+</svg>

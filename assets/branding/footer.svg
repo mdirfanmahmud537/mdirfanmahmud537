@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 120" role="img" aria-labelledby="footTitle footDesc">
+  <title id="footTitle">Lernen. Entwickeln. Wachsen.</title>
+  <desc id="footDesc">Closing banner with the motto Lernen. Entwickeln. Wachsen. — Learn. Develop. Grow.</desc>
+  <rect width="1280" height="120" fill="#0D1117"/>
+  <rect x="0" y="0" width="1280" height="2" fill="#10B981" opacity="0.7"/>
+  <text x="640" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-style="italic" fill="#D4AF37">Lernen. Entwickeln. Wachsen.</text>
+  <text x="640" y="86" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#8B949E">&#9670;  LEARN. DEVELOP. GROW.  &#9670;</text>
+  <rect x="0" y="118" width="1280" height="2" fill="#D4AF37" opacity="0.85"/>
+</svg>

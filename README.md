@@ -1,0 +1,189 @@
+<!--
+  OBSIDIAN EMERALD — SIGNATURE EDITION
+  Md Irfan Mahmud · github.com/mdirfanmahmud537
+  Design system: Obsidian #0D1117 · Graphite Navy #161B22 · Emerald #10B981
+  Neon Mint #34D399 · Deep Emerald #065F46 · Champagne Gold #D4AF37
+  Platinum #F0F6FC · Silver Grey #8B949E · Border #30363D
+  Branding assets are local SVGs in assets/branding/.
+  assets/metrics/github-metrics.svg is generated daily by .github/workflows/metrics.yml
+  assets/contributions/*.svg are generated daily by .github/workflows/contribution-snake.yml
+-->
+
+<img src="assets/branding/header.svg" alt="Md Irfan Mahmud — Software Engineering Student and Software Developer — Lernen. Entwickeln. Wachsen." width="100%">
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/typing-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/typing-light.svg">
+    <img src="assets/branding/typing-dark.svg" alt="Software Engineering Student — Building Ideas Into Software — Exploring Data Structures and Algorithms — Learning. Developing. Growing." width="700">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://mdirfanmahmud537.github.io/Portfolio/"><img src="assets/branding/social-portfolio.svg" alt="Portfolio" height="48"></a>
+  <a href="https://www.linkedin.com/in/md-irfan-mahmud-bb7316375/"><img src="assets/branding/social-linkedin.svg" alt="LinkedIn" height="48"></a>
+  <a href="https://github.com/mdirfanmahmud537"><img src="assets/branding/social-github.svg" alt="GitHub" height="48"></a>
+</p>
+
+---
+
+## ◆ About Me
+
+<img src="assets/branding/monogram.svg" alt="IM monogram" width="120" align="left">
+
+I am **Md Irfan Mahmud**, a **B.Sc. in Software Engineering** student at **Daffodil International University** (5th Semester, CGPA 3.50), based in Tongi, Gazipur, Bangladesh.
+
+I build software to learn how it works — a living snake encyclopedia used by real visitors, a personal portfolio, a banking system in C, and semester coursework in C and Java. My interests are software engineering, programming, problem solving, data structures and algorithms, web development, database systems, and exploring data science.
+
+> *Lernen. Entwickeln. Wachsen.* — Learn. Develop. Grow.
+
+<br clear="left">
+
+---
+
+## ◆ Current Focus
+
+- **Snake Menia** — maintaining and extending the live encyclopedia: 326 species, Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
+- **Data Structures & Algorithms** — regular problem-solving practice in C, C++ and Java.
+- **Data Science exploration** — Python and statistics fundamentals.
+- **5th-semester coursework** — software engineering, databases, and object-oriented programming at DIU.
+
+---
+
+## ◆ Featured Projects
+
+### Snake Menia — The Living Snake Encyclopedia
+
+<img src="https://mdirfanmahmud537.github.io/Snake-Menia/og-image.png" alt="Snake Menia — a 326-species snake encyclopedia" width="100%">
+
+A full encyclopedia of **326 snake species** with a world atlas, quiz, collections, taxonomy explorer, and native interface in **22 languages** — including Bangla. Live Supabase backend with Google sign-in, dashboard, community posts, 1:1 messaging, and an admin panel. Installable PWA with offline species pages.
+
+**326 species · 324 photos · 18 families · 95 countries · 22 languages**
+
+**Tech:** HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Storage, Realtime) · Leaflet · PWA
+
+[Repository](https://github.com/mdirfanmahmud537/Snake-Menia) · [Live Demo](https://mdirfanmahmud537.github.io/Snake-Menia/)
+
+---
+
+### Personal Portfolio
+
+A fast, accessible, static portfolio built with semantic HTML5, modern CSS, and vanilla JavaScript — self-hosted fonts, no framework, no tracking. Sections for About, Technical Skills, Featured Projects, Experience & Timeline, and Academic Highlights, plus a resume dialog.
+
+**Tech:** HTML5 · CSS3 · JavaScript
+
+[Repository](https://github.com/mdirfanmahmud537/Portfolio) · [Live Demo](https://mdirfanmahmud537.github.io/Portfolio/)
+
+---
+
+### Capstone — Banking Transaction Management System
+
+A **1,538-line C console application** for the SE 133 Software Development Capstone. Implements SRS requirements FR1–FR24 and NFR1–NFR6: login and authentication, account management, transactions, search, balance and statement history, reports, sorting, low-balance alerts, backup and restore, and action logging — with persistent text-file storage and admin, staff, and customer roles.
+
+**Tech:** C
+
+[Repository](https://github.com/mdirfanmahmud537/Capstone-Project)
+
+---
+
+### Academic Work
+
+Semester-organized university coursework, programming assignments, lab tasks, and projects in C and Java.
+
+[Repository](https://github.com/mdirfanmahmud537/Academic_Work) · [Semester 01](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-01) · [Semester 02](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-02)
+
+---
+
+## ◆ Technical Arsenal
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,py,js&theme=dark" alt="Programming languages: C, C++, Java, Python, JavaScript">
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="Web development: HTML5, CSS3">
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="Databases: MySQL, Supabase (PostgreSQL)">
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Tools: Git, GitHub, VS Code">
+
+### Computer Science Fundamentals
+
+Data Structures & Algorithms · Object-Oriented Programming · Database Systems · Software Engineering
+
+### Currently Learning
+
+Python · Data Science · Statistics — exploration in progress, not yet demonstrated in shipped projects.
+
+*Icons show technologies used in public repositories. No proficiency scores — the work above speaks for itself.*
+
+---
+
+## ◆ GitHub Engineering Dashboard
+
+<img src="assets/metrics/github-metrics.svg" alt="GitHub metrics: contribution activity, repositories, community, and language distribution for mdirfanmahmud537">
+
+*Generated daily by [GitHub Actions](.github/workflows/metrics.yml) with [lowlighter/metrics](https://github.com/lowlighter/metrics). Scope: public activity · Timezone: Asia/Dhaka. Language share reflects repository bytes, not proficiency.*
+
+---
+
+## ◆ Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contributions/github-contribution-grid-snake.svg">
+  <img alt="Animated snake moving across the contribution graph" src="assets/contributions/github-contribution-grid-snake.svg">
+</picture>
+
+*Generated daily by [GitHub Actions](.github/workflows/contribution-snake.yml) with [Platane/snk](https://github.com/Platane/snk). Every square is a real contribution — nothing is inflated.*
+
+---
+
+## ◆ Academic Journey
+
+- **B.Sc. in Software Engineering** — Daffodil International University · 2025 – Present · 5th Semester · CGPA 3.50
+- **HSC** — BAF Shaheen College · GPA 5.00
+- **SSC** — Safiuddin Sarker Academy · GPA 5.00
+
+- **[Semester 01](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-01)** — Programming Fundamentals · 14 C programming and lab exercises
+- **[Semester 02](https://github.com/mdirfanmahmud537/Academic_Work/tree/main/Semester-02)** — Coursework in progress · repository created; content being added
+
+*Semesters 03–05 will appear here as coursework lands in the [Academic_Work](https://github.com/mdirfanmahmud537/Academic_Work) repository.*
+
+---
+
+## ◆ Learning Roadmap
+
+```
+Software Engineering
+├── ✅ Programming Fundamentals (C)
+├── ✅ Object-Oriented Programming (C & Java)
+├── 🔄 Data Structures & Algorithms
+├── 🔄 Database Systems (SQL / MySQL)
+├── ✅ Web Development (HTML / CSS / JavaScript)
+├── 🔄 Supabase & Backend Basics
+└── ⏳ Software Architecture
+
+Data Science Exploration
+├── 🔄 Python
+├── ⏳ Statistics Fundamentals
+├── ⏳ Data Analysis
+└── ⏳ Machine Learning Fundamentals
+```
+
+✅ demonstrated in shipped projects or coursework · 🔄 actively learning · ⏳ planned next
+
+---
+
+## ◆ Contact
+
+The fastest way to reach me is through my [Portfolio](https://mdirfanmahmud537.github.io/Portfolio/) (contact form) or [LinkedIn](https://www.linkedin.com/in/md-irfan-mahmud-bb7316375/). My work is public on [GitHub](https://github.com/mdirfanmahmud537).
+
+---
+
+<img src="assets/branding/footer.svg" alt="Lernen. Entwickeln. Wachsen. — Learn. Develop. Grow." width="100%">

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Md Irfan Mahmud — Software Engineering Student and Software Developer</title>
+  <desc id="heroDesc">Dark obsidian banner with emerald accents and the motto Lernen. Entwickeln. Wachsen. — Learn. Develop. Grow.</desc>
+  <defs>
+    <linearGradient id="heroTop" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#10B981"/>
+      <stop offset="0.55" stop-color="#34D399"/>
+      <stop offset="1" stop-color="#D4AF37"/>
+    </linearGradient>
+    <radialGradient id="heroGlow" cx="0.82" cy="0.25" r="0.55">
+      <stop offset="0" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="heroFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D1117" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1280" height="360" fill="#0D1117"/>
+  <rect width="1280" height="360" fill="url(#heroGlow)"/>
+
+  <!-- Engineering grid -->
+  <g stroke="#161B22" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="360"/><line x1="160" y1="0" x2="160" y2="360"/>
+    <line x1="240" y1="0" x2="240" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/>
+    <line x1="400" y1="0" x2="400" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="560" y1="0" x2="560" y2="360"/><line x1="640" y1="0" x2="640" y2="360"/>
+    <line x1="720" y1="0" x2="720" y2="360"/><line x1="800" y1="0" x2="800" y2="360"/>
+    <line x1="880" y1="0" x2="880" y2="360"/><line x1="960" y1="0" x2="960" y2="360"/>
+    <line x1="1040" y1="0" x2="1040" y2="360"/><line x1="1120" y1="0" x2="1120" y2="360"/>
+    <line x1="1200" y1="0" x2="1200" y2="360"/>
+    <line x1="0" y1="60" x2="1280" y2="60"/><line x1="0" y1="120" x2="1280" y2="120"/>
+    <line x1="0" y1="180" x2="1280" y2="180"/><line x1="0" y1="240" x2="1280" y2="240"/>
+    <line x1="0" y1="300" x2="1280" y2="300"/>
+  </g>
+
+  <!-- Circuit motif, right side -->
+  <g stroke="#10B981" stroke-width="1.5" fill="none" opacity="0.35">
+    <circle cx="1060" cy="90" r="7"/><circle cx="1150" cy="150" r="7"/><circle cx="1010" cy="210" r="7"/>
+    <circle cx="1140" cy="260" r="7"/><circle cx="1210" cy="90" r="5"/>
+    <polyline points="1060,90 1150,150 1010,210 1140,260"/>
+    <line x1="1150" y1="150" x2="1210" y2="90"/>
+  </g>
+  <g fill="#34D399" opacity="0.65">
+    <circle cx="1060" cy="90" r="3"/><circle cx="1150" cy="150" r="3"/>
+    <circle cx="1010" cy="210" r="3"/><circle cx="1140" cy="260" r="3"/>
+  </g>
+  <text x="1020" y="330" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="120" font-weight="700" fill="#10B981" opacity="0.07">&lt;/&gt;</text>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1280" height="5" fill="url(#heroTop)"/>
+
+  <!-- Monogram hexagon -->
+  <g>
+    <polygon points="96,92 156,126 156,196 96,230 36,196 36,126" fill="#161B22" stroke="#10B981" stroke-width="2.5"/>
+    <polygon points="96,102 146,131 146,189 96,218 46,189 46,131" fill="none" stroke="#30363D" stroke-width="1"/>
+    <text x="96" y="176" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="2" fill="#F0F6FC">IM</text>
+  </g>
+
+  <!-- Identity -->
+  <text x="188" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="5" fill="#F0F6FC">MD IRFAN MAHMUD</text>
+  <text x="190" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="2" fill="#34D399">Software Engineering Student  &#183;  Software Developer</text>
+  <text x="190" y="240" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#D4AF37">Lernen. Entwickeln. Wachsen.</text>
+  <text x="190" y="274" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#8B949E">LEARN. DEVELOP. GROW.  &#8212;  DHAKA, BANGLADESH</text>
+
+  <!-- Bottom fade + gold hairline -->
+  <rect x="0" y="300" width="1280" height="60" fill="url(#heroFade)"/>
+  <rect x="0" y="356" width="1280" height="2" fill="#D4AF37" opacity="0.85"/>
+</svg>
