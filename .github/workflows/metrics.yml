@@ -66,15 +66,30 @@ jobs:
           config_timezone: Asia/Dhaka
           # Fetch ALL related repositories (2026-12-04): with the default
           # affiliations=owner, the base query returns only 1 repository
-          # (this profile repo) under GITHUB_TOKEN, so indepth languages
-          # sees only its 14 commits (Python only). Empty disables the
-          # filter; this user has no orgs/collaborations, so it is just
-          # his 5 owned repos. Verify on the next run: the card should
-          # show "5 Repositories" and HTML/JavaScript in languages; if it
-          # still shows 1, the fallback is plugin_languages_indepth_custom.
+          # (this profile repo) under GITHUB_TOKEN, so the card said
+          # "1 Repository". Empty disables the filter and the card now
+          # correctly shows "5 Repositories" / "69.5 MB used".
+          # BUT it did NOT fix languages — run #12 shows "0 Languages /
+          # No push activity found". Root cause (verified from the pinned
+          # action source): the languages plugin reads repo NODES from the
+          # base query, and the base plugin's paginated node fetch
+          # silently yields 0 nodes when its FIRST query fails — the
+          # `continue` in its catch jumps to the do-while condition,
+          # where pushed=0 exits the loop with no error (the run still
+          # passes). The bulk query (totalCount) succeeds separately, so
+          # the card shows 5 repos while languages sees none. The
+          # indepth analyzer then has no repos to clone, so it finds
+          # 0 commits. Author matching itself is proven fine (git log
+          # --author finds 103 commits across the 4 repos).
+          # Fix: list the other repos explicitly as indepth_custom
+          # strings. String repos bypass the base-query node list AND
+          # the ignore() filter entirely (indepth.mjs) — the analyzer
+          # clones them by name and runs git log + linguist on them.
+          # The profile repo itself still comes from the base query.
           repositories_affiliations: ""
           plugin_languages: yes
           plugin_languages_indepth: yes
+          plugin_languages_indepth_custom: "mdirfanmahmud537/Snake-Menia, mdirfanmahmud537/Portfolio, mdirfanmahmud537/Academic_Work, mdirfanmahmud537/Capstone-Project"
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: tex, dockerfile, makefile, shell
@@ -104,6 +119,18 @@ jobs:
             .field svg {
               fill: #34D399;
             }
+            /* Streak fix 2026-12-04: the isocalendar plugin hardcodes
+               style="margin-top: -130px" on its chart SVG, so the 3D
+               calendar is pulled up over the streak rows and covers
+               them (verified in headless Chromium: chart top 380 over
+               streak text at 414-508). An !important rule beats the
+               inline style; the chart then sits below the streak text
+               (chart top 510) with nothing covered and the calendar
+               itself intact. The action re-measures the SVG height at
+               render time, so the card just grows ~130px taller. */
+            svg[style*="margin-top"] {
+              margin-top: 0 !important;
+            }
           extras_js: |
             for (const {a, b} of [
               {a:"#ebedf0", b:"#161B22"},
@@ -123,15 +150,30 @@ jobs:
           config_timezone: Asia/Dhaka
           # Fetch ALL related repositories (2026-12-04): with the default
           # affiliations=owner, the base query returns only 1 repository
-          # (this profile repo) under GITHUB_TOKEN, so indepth languages
-          # sees only its 14 commits (Python only). Empty disables the
-          # filter; this user has no orgs/collaborations, so it is just
-          # his 5 owned repos. Verify on the next run: the card should
-          # show "5 Repositories" and HTML/JavaScript in languages; if it
-          # still shows 1, the fallback is plugin_languages_indepth_custom.
+          # (this profile repo) under GITHUB_TOKEN, so the card said
+          # "1 Repository". Empty disables the filter and the card now
+          # correctly shows "5 Repositories" / "69.5 MB used".
+          # BUT it did NOT fix languages — run #12 shows "0 Languages /
+          # No push activity found". Root cause (verified from the pinned
+          # action source): the languages plugin reads repo NODES from the
+          # base query, and the base plugin's paginated node fetch
+          # silently yields 0 nodes when its FIRST query fails — the
+          # `continue` in its catch jumps to the do-while condition,
+          # where pushed=0 exits the loop with no error (the run still
+          # passes). The bulk query (totalCount) succeeds separately, so
+          # the card shows 5 repos while languages sees none. The
+          # indepth analyzer then has no repos to clone, so it finds
+          # 0 commits. Author matching itself is proven fine (git log
+          # --author finds 103 commits across the 4 repos).
+          # Fix: list the other repos explicitly as indepth_custom
+          # strings. String repos bypass the base-query node list AND
+          # the ignore() filter entirely (indepth.mjs) — the analyzer
+          # clones them by name and runs git log + linguist on them.
+          # The profile repo itself still comes from the base query.
           repositories_affiliations: ""
           plugin_languages: yes
           plugin_languages_indepth: yes
+          plugin_languages_indepth_custom: "mdirfanmahmud537/Snake-Menia, mdirfanmahmud537/Portfolio, mdirfanmahmud537/Academic_Work, mdirfanmahmud537/Capstone-Project"
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: tex, dockerfile, makefile, shell
@@ -160,6 +202,18 @@ jobs:
             }
             .field svg {
               fill: #047857;
+            }
+            /* Streak fix 2026-12-04: the isocalendar plugin hardcodes
+               style="margin-top: -130px" on its chart SVG, so the 3D
+               calendar is pulled up over the streak rows and covers
+               them (verified in headless Chromium: chart top 380 over
+               streak text at 414-508). An !important rule beats the
+               inline style; the chart then sits below the streak text
+               (chart top 510) with nothing covered and the calendar
+               itself intact. The action re-measures the SVG height at
+               render time, so the card just grows ~130px taller. */
+            svg[style*="margin-top"] {
+              margin-top: 0 !important;
             }
           extras_js: |
             for (const {a, b} of [
