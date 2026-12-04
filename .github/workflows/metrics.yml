@@ -64,6 +64,15 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Dhaka
+          # Fetch ALL related repositories (2026-12-04): with the default
+          # affiliations=owner, the base query returns only 1 repository
+          # (this profile repo) under GITHUB_TOKEN, so indepth languages
+          # sees only its 14 commits (Python only). Empty disables the
+          # filter; this user has no orgs/collaborations, so it is just
+          # his 5 owned repos. Verify on the next run: the card should
+          # show "5 Repositories" and HTML/JavaScript in languages; if it
+          # still shows 1, the fallback is plugin_languages_indepth_custom.
+          repositories_affiliations: ""
           plugin_languages: yes
           plugin_languages_indepth: yes
           plugin_languages_details: percentage
@@ -72,8 +81,13 @@ jobs:
           plugin_languages_categories: markup, programming
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_activity: yes
-          plugin_activity_limit: 5
+          # Disabled 2026-12-04: the upstream activity plugin crashes on
+          # every PushEvent (GitHub no longer returns payload.commits in
+          # the Events API, so plugins/activity/index.mjs:140 throws
+          # TypeError) and the card renders "Recent activity: Unexpected
+          # error". The header Activity stats (commits etc.) come from
+          # GraphQL and are unaffected; only the Recent activity list goes.
+          plugin_activity: no
           output_action: none
           filename: assets/metrics/github-metrics-dark.svg
           extras_css: |
@@ -107,6 +121,15 @@ jobs:
           template: classic
           base: header, activity, community, repositories, metadata
           config_timezone: Asia/Dhaka
+          # Fetch ALL related repositories (2026-12-04): with the default
+          # affiliations=owner, the base query returns only 1 repository
+          # (this profile repo) under GITHUB_TOKEN, so indepth languages
+          # sees only its 14 commits (Python only). Empty disables the
+          # filter; this user has no orgs/collaborations, so it is just
+          # his 5 owned repos. Verify on the next run: the card should
+          # show "5 Repositories" and HTML/JavaScript in languages; if it
+          # still shows 1, the fallback is plugin_languages_indepth_custom.
+          repositories_affiliations: ""
           plugin_languages: yes
           plugin_languages_indepth: yes
           plugin_languages_details: percentage
@@ -115,8 +138,13 @@ jobs:
           plugin_languages_categories: markup, programming
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-          plugin_activity: yes
-          plugin_activity_limit: 5
+          # Disabled 2026-12-04: the upstream activity plugin crashes on
+          # every PushEvent (GitHub no longer returns payload.commits in
+          # the Events API, so plugins/activity/index.mjs:140 throws
+          # TypeError) and the card renders "Recent activity: Unexpected
+          # error". The header Activity stats (commits etc.) come from
+          # GraphQL and are unaffected; only the Recent activity list goes.
+          plugin_activity: no
           output_action: none
           filename: assets/metrics/github-metrics.svg
           extras_css: |
