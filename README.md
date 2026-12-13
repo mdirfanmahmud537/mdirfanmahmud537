@@ -43,7 +43,7 @@ I build software to learn how it works — a living snake encyclopedia, a person
 
 ## ◆ Current Focus
 
-- **Snake Menia** — maintaining the live encyclopedia: 326 species, Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
+- **Snake Mania** — maintaining the live encyclopedia: 4,252 living species across 33 families, Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
 - **Data Structures & Algorithms** — regular problem-solving practice in C, plus Java OOP coursework at DIU.
 - **Data Science exploration** — Python and statistics fundamentals.
 - **5th-semester coursework** — software engineering, databases, and object-oriented programming at DIU.
@@ -52,17 +52,17 @@ I build software to learn how it works — a living snake encyclopedia, a person
 
 ## ◆ Featured Projects
 
-### Snake Menia — The Living Snake Encyclopedia
+### Snake Mania — The Living Snake Encyclopedia
 
-<img src="assets/projects/snake-menia-preview.webp" alt="Snake Menia homepage — a 326-species snake encyclopedia" width="100%">
+<img src="assets/projects/snake-menia-preview.webp" alt="Snake Mania homepage — an encyclopedia of all 4,252 living snake species" width="100%">
 
-A full encyclopedia of **326 snake species** with a world atlas, quiz, collections, taxonomy explorer, and native interface in **22 languages** — including Bangla. Live Supabase backend with Google sign-in, dashboard, community posts, 1:1 messaging, and an admin panel. Installable PWA with offline species pages.
+A full encyclopedia of **4,252 living snake species** (326 fully profiled) with a world atlas, quiz, collections, taxonomy explorer, and native interface in **22 languages** — including Bangla. Live Supabase backend with Google sign-in, dashboard, community posts, 1:1 messaging, and an admin panel. Installable PWA with offline species pages.
 
-**326 species · 324 photos · 18 families · 95 countries · 22 languages**
+**4,252 species · 3,198 species with verified photos · 33 families · 22 languages**
 
 **Tech:** HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Storage, Realtime) · Leaflet · PWA
 
-[Repository](https://github.com/mdirfanmahmud537/Snake-Menia) · [Live Demo](https://mdirfanmahmud537.github.io/Snake-Menia/)
+[Repository](https://github.com/mdirfanmahmud537/Snake-Mania) · [Live Demo](https://mdirfanmahmud537.github.io/Snake-Mania/) · [Cloudflare](https://snake-menia.pages.dev)
 
 ### Personal Portfolio
 
