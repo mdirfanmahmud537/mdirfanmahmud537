@@ -89,7 +89,7 @@ jobs:
           repositories_affiliations: ""
           plugin_languages: yes
           plugin_languages_indepth: yes
-          plugin_languages_indepth_custom: "mdirfanmahmud537/Snake-Menia, mdirfanmahmud537/Portfolio, mdirfanmahmud537/Academic_Work, mdirfanmahmud537/Capstone-Project"
+          plugin_languages_indepth_custom: "mdirfanmahmud537/Snake-Mania, mdirfanmahmud537/Portfolio, mdirfanmahmud537/Academic_Work, mdirfanmahmud537/Capstone-Project"
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: tex, dockerfile, makefile, shell
@@ -173,7 +173,7 @@ jobs:
           repositories_affiliations: ""
           plugin_languages: yes
           plugin_languages_indepth: yes
-          plugin_languages_indepth_custom: "mdirfanmahmud537/Snake-Menia, mdirfanmahmud537/Portfolio, mdirfanmahmud537/Academic_Work, mdirfanmahmud537/Capstone-Project"
+          plugin_languages_indepth_custom: "mdirfanmahmud537/Snake-Mania, mdirfanmahmud537/Portfolio, mdirfanmahmud537/Academic_Work, mdirfanmahmud537/Capstone-Project"
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: tex, dockerfile, makefile, shell
