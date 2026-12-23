@@ -145,7 +145,7 @@ Data Structures & Algorithms · Object-Oriented Programming · Database Systems 
 
 Java (OOP coursework) · Data Science with Python · Statistics — actively learning, not yet demonstrated in shipped projects.
 
-*Technology icons: Simple Icons (CC0 1.0), stored locally. Shown technologies are used in public repositories; Python is used in build and tooling scripts, and its application-level use for data science is still being learned. No proficiency scores — the work above speaks for itself.*
+*Technology icons: Simple Icons (CC0 1.0), stored locally. Shown technologies are used in public repositories; Python powers the SentinelOps FastAPI backend and build/tooling scripts, while its data-science use is still being learned. No proficiency scores — the work above speaks for itself.*
 
 ---
 
