@@ -33,7 +33,7 @@
 
 I am **Md Irfan Mahmud**, a software engineering student at **Daffodil International University**, based in Tongi, Gazipur, Bangladesh.
 
-I build software to learn how it works — a living snake encyclopedia, a personal portfolio, a banking system in C, and semester coursework in C and Java. My interests are software engineering, programming, problem solving, data structures and algorithms, web development, database systems, and exploring data science.
+I build software to learn how it works — a living snake encyclopedia, an infrastructure monitoring and incident management platform, a personal portfolio, a banking system in C, and semester coursework in C and Java. My interests are software engineering, programming, problem solving, data structures and algorithms, web development, database systems, and exploring data science.
 
 > *Lernen. Entwickeln. Wachsen.* — Learn. Develop. Grow.
 
@@ -43,7 +43,8 @@ I build software to learn how it works — a living snake encyclopedia, a person
 
 ## ◆ Current Focus
 
-- **Snake Mania** — maintaining the live encyclopedia: 4,252 living species across 33 families, Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
+- **Snake Mania** — maintaining the live encyclopedia at [snake-menia.pages.dev](https://snake-menia.pages.dev): 4,252 living species across 33 families and 551 genera (326 fully profiled), Supabase backend (auth, dashboard, community, messaging), and PWA with offline support.
+- **SentinelOps** — infrastructure monitoring and intelligent incident management platform (React + TypeScript frontend, FastAPI backend); MVP verified locally, public deployment next.
 - **Data Structures & Algorithms** — regular problem-solving practice in C, plus Java OOP coursework at DIU.
 - **Data Science exploration** — Python and statistics fundamentals.
 - **5th-semester coursework** — software engineering, databases, and object-oriented programming at DIU.
@@ -56,13 +57,25 @@ I build software to learn how it works — a living snake encyclopedia, a person
 
 <img src="assets/projects/snake-menia-preview.webp" alt="Snake Mania homepage — an encyclopedia of all 4,252 living snake species" width="100%">
 
-A full encyclopedia of **4,252 living snake species** (326 fully profiled) with a world atlas, quiz, collections, taxonomy explorer, and native interface in **22 languages** — including Bangla. Live Supabase backend with Google sign-in, dashboard, community posts, 1:1 messaging, and an admin panel. Installable PWA with offline species pages.
+A full encyclopedia of **4,252 living snake species** across **33 families and 551 genera** (326 fully profiled) with a world atlas, quiz, collections, taxonomy explorer, and native interface in **22 languages** — including Bangla. Live Supabase backend with Google sign-in, dashboard, community posts, 1:1 messaging, and an admin panel. Installable PWA with offline species pages.
 
-**4,252 species · 3,198 species with verified photos · 33 families · 22 languages**
+**4,252 checklist species · 326 fully profiled · 3,223 checklist species with a verified photo · 33 families · 551 genera · 22 languages**
+
+Venom status, scoped to the 4,252 checklist species: **1,781 venomous & mildly venomous · 2,049 non-venomous · 422 not yet verified** — each labelled by confidence (verified, species-level sourced, or inferred from family/genus); unknowns are shown as unknown, never guessed.
 
 **Tech:** HTML · CSS · JavaScript · Supabase (PostgreSQL, Auth, Storage, Realtime) · Leaflet · PWA
 
-[Repository](https://github.com/mdirfanmahmud537/Snake-Mania) · [Live Demo](https://mdirfanmahmud537.github.io/Snake-Mania/) · [Cloudflare](https://snake-menia.pages.dev)
+[Live Site](https://snake-menia.pages.dev) · [Repository](https://github.com/mdirfanmahmud537/Snake-Mania) · [GitHub Pages mirror](https://mdirfanmahmud537.github.io/Snake-Mania/)
+
+### SentinelOps — Infrastructure Monitoring & Incident Management
+
+An open-source infrastructure monitoring and intelligent incident management platform: website/API/TCP/DNS monitoring with SSRF protection, a host metrics agent (CPU, RAM, disk), live dashboard over WebSocket, incident lifecycle with assignment and comments, alert rules, anomaly detection, analytics (MTTD/MTTR, uptime), public status pages, workspaces with role-based access, and audit logs.
+
+**Status:** MVP implemented and verified locally (all 12 acceptance checks passed, December 2026); not yet publicly deployed — run it from the repository.
+
+**Tech:** React · TypeScript · Vite · Tailwind CSS · Python · FastAPI · SQLAlchemy · Alembic · PostgreSQL · WebSocket · GitHub Actions CI
+
+[Repository](https://github.com/mdirfanmahmud537/SentinelOps)
 
 ### Personal Portfolio
 
@@ -100,13 +113,17 @@ Semester-organized university coursework, programming assignments, lab tasks, an
 
 <img src="assets/icons/c.svg" alt="C" height="40"> <img src="assets/icons/python.svg" alt="Python" height="40"> <img src="assets/icons/javascript.svg" alt="JavaScript" height="40">
 
-C · Python · JavaScript
+C · Python · JavaScript · TypeScript
 
 ### Web Development
 
 <img src="assets/icons/html5.svg" alt="HTML5" height="40"> <img src="assets/icons/css.svg" alt="CSS3" height="40"> <img src="assets/icons/leaflet.svg" alt="Leaflet" height="40">
 
-HTML5 · CSS3 · Leaflet · PWA
+HTML5 · CSS3 · React · Vite · Tailwind CSS · Leaflet · PWA
+
+### Backend & APIs
+
+FastAPI · SQLAlchemy · Alembic · REST APIs · WebSocket · JWT Authentication · Supabase Auth
 
 ### Databases
 
@@ -118,7 +135,7 @@ PostgreSQL · Supabase
 
 <img src="assets/icons/git.svg" alt="Git" height="40"> <img src="assets/icons/github.svg" alt="GitHub" height="40"> <img src="assets/icons/vscode.svg" alt="VS Code" height="40">
 
-Git · GitHub · VS Code
+Git · GitHub · GitHub Actions · VS Code
 
 ### Computer Science Fundamentals
 
@@ -178,6 +195,8 @@ Software Engineering
 ├── 🔄 Data Structures & Algorithms
 ├── ✅ Database Systems (SQL / PostgreSQL)
 ├── ✅ Web Development (HTML / CSS / JavaScript)
+├── ✅ React & TypeScript (SentinelOps frontend)
+├── ✅ Backend APIs (FastAPI / SQLAlchemy / PostgreSQL)
 ├── ✅ Supabase & Backend Basics
 └── ⏳ Software Architecture
 
