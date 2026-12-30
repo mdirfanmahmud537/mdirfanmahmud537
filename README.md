@@ -1,67 +1,30 @@
-<img src="assets/branding/header.svg" alt="Md Irfan Mahmud — Software Engineering Student and Software Developer — Lernen. Entwickeln. Wachsen." width="100%">
+<img src="assets/branding/header.svg" alt="Md Irfan Mahmud — Software Engineering Student — Lernen. Entwickeln. Wachsen." width="100%">
 
-Software Engineering student at Daffodil International University, based in Tongi, Gazipur, Bangladesh.
-I build live web software — a snake encyclopedia, a monitoring platform, defensive cyber security tools, and tools to learn how systems work. *Lernen. Entwickeln. Wachsen.*
+## Md Irfan Mahmud
 
-**Current focus**
-- Maintaining Snake Mania and SentinelOps, both live; building defensive cyber security tools (ShieldPosture, Password Strength Checker).
-- Data Structures & Algorithms practice in C; Java OOP coursework.
-- 5th-semester coursework: software engineering and databases.
+Software Engineering student at Daffodil International University, Bangladesh.
+Fifth semester completed, entering the sixth — CGPA 3.70.
 
-## ◆ Featured Projects
+Interested in **AI, machine learning and Python**. *Lernen. Entwickeln. Wachsen.*
 
-### Snake Mania — The Living Snake Encyclopedia
-Live encyclopedia of **4,252 species**, **326 fully profiled**, in **22 languages**, with atlas, quiz, collections and offline PWA.
-Tech: HTML · CSS · JavaScript · Supabase · Leaflet · PWA
-[Live](https://snake-menia.pages.dev) · [Repo](https://github.com/mdirfanmahmud537/Snake-Mania)
+**Studied so far:** computer fundamentals · C structured programming · data structures · database management systems · software requirements · Java OOP · algorithms
 
-### SentinelOps — Infrastructure Monitoring & Incident Management
-Live monitoring platform: website/API checks, host agent, incidents, alerts, status pages, workspaces.
-Tech: React · TypeScript · Python · FastAPI · PostgreSQL · WebSocket
-[Live](https://sentinelops-e4b.pages.dev) · [Repo](https://github.com/mdirfanmahmud537/SentinelOps)
-*Free-tier backend sleeps when idle; first load can take ~50s.*
+## Projects
 
-### ShieldPosture — Website Security Posture Scanner
-Defensive scanner grading a site **A–F** on HTTPS/TLS, security headers, cookie flags and DNS email authentication, with a fix for every finding. SSRF-safe, read-only public checks, **81 tests**. Sample scans in repo; no live demo yet.
-Tech: Python · FastAPI · TLS · DNS · pytest
-[Repo](https://github.com/mdirfanmahmud537/ShieldPosture)
+- **[Snake Mania](https://snake-menia.pages.dev)** — a live snake encyclopedia website. [Repo](https://github.com/mdirfanmahmud537/Snake-Mania)
+- **[SentinelOps](https://sentinelops-e4b.pages.dev)** — a website monitoring project. [Repo](https://github.com/mdirfanmahmud537/SentinelOps) *(free-tier backend may take ~1 min to wake)*
+- **[ShieldPosture](https://shieldposture.onrender.com)** — a simple website security checker with an A–F grade. [Repo](https://github.com/mdirfanmahmud537/ShieldPosture) *(free hosting sleeps when idle)*
+- **[Password Strength Checker](https://mdirfanmahmud537.github.io/Password-Strength-Checker/)** — a beginner-friendly password checker; the password never leaves your device. [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker)
+- **[Banking System](https://github.com/mdirfanmahmud537/Capstone-Project)** — my semester 4 capstone project in C.
+- **[Academic Work](https://github.com/mdirfanmahmud537/Academic_Work)** — university coursework, organised by semester.
+- **[Portfolio](https://mdirfanmahmud537.github.io/Portfolio/)** — my personal portfolio. [Repo](https://github.com/mdirfanmahmud537/Portfolio)
 
-### Password Strength Checker
-Beginner-friendly password checker (Python CLI + client-side web), score 0–100, **32 tests** — password never leaves your device.
-Tech: Python · JavaScript · HTML · CSS
-[Live](https://mdirfanmahmud537.github.io/Password-Strength-Checker/) · [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker)
+## Education
 
-### Portfolio
-Fast static portfolio, no framework, contact form with Turnstile.
-Tech: HTML · CSS · JavaScript · Cloudflare Workers
-[Live](https://mdirfanmahmud537.github.io/Portfolio/) · [Repo](https://github.com/mdirfanmahmud537/Portfolio)
+- B.Sc. in Software Engineering — Daffodil International University · CGPA 3.70
+- HSC — BAF Shaheen College Dhaka · GPA 5.00
+- SSC — Safiuddin Sarker Academy & College · GPA 5.00
 
-### Banking System (Capstone)
-C console banking system: accounts, deposits, transfers, role-based auth, persistent storage.
-Tech: C
-[Repo](https://github.com/mdirfanmahmud537/Capstone-Project)
+## Contact
 
-### Academic Work
-Semester-organized coursework, labs and projects in C and Java.
-[Repo](https://github.com/mdirfanmahmud537/Academic_Work)
-
-## ◆ Technical Skills
-**Languages:** C · Python · JavaScript · TypeScript · Java (learning)
-**Web:** HTML5 · CSS3 · React · Vite · Tailwind CSS · Leaflet · PWA
-**Backend & DB:** FastAPI · SQLAlchemy · REST · WebSocket · PostgreSQL · Supabase
-**Tools:** Git · GitHub · GitHub Actions · VS Code
-**CS:** DSA · OOP · Database Systems · Software Engineering
-
-## ◆ GitHub Stats
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics/github-metrics-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/metrics/github-metrics.svg">
-  <img src="assets/metrics/github-metrics.svg" alt="GitHub metrics for mdirfanmahmud537">
-</picture>
-
-## ◆ Academic Background
-- B.Sc. Software Engineering — Daffodil International University · 5th semester · CGPA 3.50
-- HSC — BAF Shaheen College · GPA 5.00 · SSC — Safiuddin Sarker Academy · GPA 5.00
-
-## ◆ Contact
 [Portfolio](https://mdirfanmahmud537.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/md-irfan-mahmud-bb7316375/) · [GitHub](https://github.com/mdirfanmahmud537)

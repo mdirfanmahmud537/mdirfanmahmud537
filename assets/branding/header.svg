@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Md Irfan Mahmud — Software Engineering Student and Software Developer</title>
+  <title id="heroTitle">Md Irfan Mahmud — Software Engineering Student</title>
   <desc id="heroDesc">Dark obsidian banner with emerald accents and the motto Lernen. Entwickeln. Wachsen. — Learn. Develop. Grow.</desc>
   <defs>
     <linearGradient id="heroTop" x1="0" y1="0" x2="1" y2="0">
@@ -61,7 +61,7 @@
 
   <!-- Identity -->
   <text x="188" y="152" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="5" fill="#F0F6FC">MD IRFAN MAHMUD</text>
-  <text x="190" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="2" fill="#34D399">Software Engineering Student  &#183;  Software Developer</text>
+  <text x="190" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="2" fill="#34D399">Software Engineering Student</text>
   <text x="190" y="240" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#D4AF37">Lernen. Entwickeln. Wachsen.</text>
   <text x="190" y="274" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" letter-spacing="4" fill="#8B949E">LEARN. DEVELOP. GROW.  &#8212;  DHAKA, BANGLADESH</text>
 
