@@ -1,10 +1,10 @@
 <img src="assets/branding/header.svg" alt="Md Irfan Mahmud — Software Engineering Student and Software Developer — Lernen. Entwickeln. Wachsen." width="100%">
 
 Software Engineering student at Daffodil International University, based in Tongi, Gazipur, Bangladesh.
-I build live web software — a snake encyclopedia, a monitoring platform, and tools to learn how systems work. *Lernen. Entwickeln. Wachsen.*
+I build live web software — a snake encyclopedia, a monitoring platform, defensive cyber security tools, and tools to learn how systems work. *Lernen. Entwickeln. Wachsen.*
 
 **Current focus**
-- Maintaining Snake Mania and SentinelOps, both live.
+- Maintaining Snake Mania and SentinelOps, both live; building defensive cyber security tools (ShieldPosture, Password Strength Checker).
 - Data Structures & Algorithms practice in C; Java OOP coursework.
 - 5th-semester coursework: software engineering and databases.
 
@@ -20,6 +20,16 @@ Live monitoring platform: website/API checks, host agent, incidents, alerts, sta
 Tech: React · TypeScript · Python · FastAPI · PostgreSQL · WebSocket
 [Live](https://sentinelops-e4b.pages.dev) · [Repo](https://github.com/mdirfanmahmud537/SentinelOps)
 *Free-tier backend sleeps when idle; first load can take ~50s.*
+
+### ShieldPosture — Website Security Posture Scanner
+Defensive scanner grading a site **A–F** on HTTPS/TLS, security headers, cookie flags and DNS email authentication, with a fix for every finding. SSRF-safe, read-only public checks, **52 tests**. Sample scans in repo; no live demo yet.
+Tech: Python · FastAPI · TLS · DNS · pytest
+[Repo](https://github.com/mdirfanmahmud537/ShieldPosture)
+
+### Password Strength Checker
+Beginner-friendly password checker (Python CLI + client-side web), score 0–100, **17 tests** — password never leaves your device.
+Tech: Python · JavaScript · HTML · CSS
+[Live](https://mdirfanmahmud537.github.io/Password-Strength-Checker/) · [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker)
 
 ### Portfolio
 Fast static portfolio, no framework, contact form with Turnstile.
