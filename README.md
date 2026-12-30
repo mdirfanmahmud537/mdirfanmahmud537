@@ -22,12 +22,12 @@ Tech: React · TypeScript · Python · FastAPI · PostgreSQL · WebSocket
 *Free-tier backend sleeps when idle; first load can take ~50s.*
 
 ### ShieldPosture — Website Security Posture Scanner
-Defensive scanner grading a site **A–F** on HTTPS/TLS, security headers, cookie flags and DNS email authentication, with a fix for every finding. SSRF-safe, read-only public checks, **52 tests**. Sample scans in repo; no live demo yet.
+Defensive scanner grading a site **A–F** on HTTPS/TLS, security headers, cookie flags and DNS email authentication, with a fix for every finding. SSRF-safe, read-only public checks, **81 tests**. Sample scans in repo; no live demo yet.
 Tech: Python · FastAPI · TLS · DNS · pytest
 [Repo](https://github.com/mdirfanmahmud537/ShieldPosture)
 
 ### Password Strength Checker
-Beginner-friendly password checker (Python CLI + client-side web), score 0–100, **17 tests** — password never leaves your device.
+Beginner-friendly password checker (Python CLI + client-side web), score 0–100, **32 tests** — password never leaves your device.
 Tech: Python · JavaScript · HTML · CSS
 [Live](https://mdirfanmahmud537.github.io/Password-Strength-Checker/) · [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker)
 
