@@ -17,7 +17,7 @@ Interested in **AI, machine learning and Python**. *Lernen. Entwickeln. Wachsen.
 - **[Password Strength Checker](https://password-strength-checker-3m90.onrender.com)** — a beginner-friendly password checker; the password never leaves your device. [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker) *(free hosting sleeps when idle)*
 - **[Banking System](https://github.com/mdirfanmahmud537/Capstone-Project)** — my semester 4 capstone project in C.
 - **[Academic Work](https://github.com/mdirfanmahmud537/Academic_Work)** — university coursework, organised by semester.
-- **[Portfolio](https://mdirfanmahmud537.github.io/Portfolio/)** — my personal portfolio. [Repo](https://github.com/mdirfanmahmud537/Portfolio)
+- **[Portfolio](https://portfolio.mdirfanmahmud537.workers.dev)** — my personal portfolio (contact form active). [Mirror](https://mdirfanmahmud537.github.io/Portfolio/) · [Repo](https://github.com/mdirfanmahmud537/Portfolio)
 
 ## Education
 
@@ -27,4 +27,4 @@ Interested in **AI, machine learning and Python**. *Lernen. Entwickeln. Wachsen.
 
 ## Contact
 
-[Portfolio](https://mdirfanmahmud537.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/md-irfan-mahmud-bb7316375/) · [GitHub](https://github.com/mdirfanmahmud537)
+[Portfolio](https://portfolio.mdirfanmahmud537.workers.dev) · [LinkedIn](https://www.linkedin.com/in/md-irfan-mahmud-bb7316375/) · [GitHub](https://github.com/mdirfanmahmud537)

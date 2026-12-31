@@ -68,6 +68,10 @@ def check_readme():
         "used by real visitors": "no public evidence of real visitors",
         "repository bytes": "language share is sampled from recent commits, not repo bytes",
         "Python 100%": "do not hardcode a language share",
+        "full-stack": "present plainly as a Software Engineering student",
+        "Full-Stack": "present plainly as a Software Engineering student",
+        "CGPA 3.50": "CGPA is 3.70",
+        "DHAKA, BANGLADESH": "based in Tongi, Gazipur, Bangladesh",
     }
     for phrase, why in false_claims.items():
         if phrase in text:
@@ -142,10 +146,8 @@ def check_assets(text):
     for asset in sorted((ROOT / "assets").rglob("*")):
         if asset.is_file() and asset.suffix in (".svg", ".webp", ".png"):
             rel = str(asset.relative_to(ROOT))
-            if rel not in text and asset.suffix != ".svg":
+            if rel not in text:
                 warn(f"local asset not referenced by README: {rel}")
-            elif rel not in text and rel.startswith("assets/icons/"):
-                warn(f"local icon not referenced by README: {rel}")
 
     # Every local SVG must be valid XML with a viewBox, no scripts, and no
     # external resource references. Generated metrics SVGs get their
