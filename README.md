@@ -14,7 +14,7 @@ Interested in **AI, machine learning and Python**. *Lernen. Entwickeln. Wachsen.
 - **[Snake Mania](https://snake-menia.pages.dev)** — a live snake encyclopedia website. [Repo](https://github.com/mdirfanmahmud537/Snake-Mania)
 - **[SentinelOps](https://sentinelops-e4b.pages.dev)** — a website monitoring project. [Repo](https://github.com/mdirfanmahmud537/SentinelOps) *(free-tier backend may take ~1 min to wake)*
 - **[ShieldPosture](https://shieldposture.onrender.com)** — a simple website security checker with an A–F grade. [Repo](https://github.com/mdirfanmahmud537/ShieldPosture) *(free hosting sleeps when idle)*
-- **[Password Strength Checker](https://mdirfanmahmud537.github.io/Password-Strength-Checker/)** — a beginner-friendly password checker; the password never leaves your device. [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker)
+- **[Password Strength Checker](https://password-strength-checker-3m90.onrender.com)** — a beginner-friendly password checker; the password never leaves your device. [Repo](https://github.com/mdirfanmahmud537/Password-Strength-Checker) *(free hosting sleeps when idle)*
 - **[Banking System](https://github.com/mdirfanmahmud537/Capstone-Project)** — my semester 4 capstone project in C.
 - **[Academic Work](https://github.com/mdirfanmahmud537/Academic_Work)** — university coursework, organised by semester.
 - **[Portfolio](https://mdirfanmahmud537.github.io/Portfolio/)** — my personal portfolio. [Repo](https://github.com/mdirfanmahmud537/Portfolio)
